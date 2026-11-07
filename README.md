@@ -153,6 +153,7 @@ are Copyright (c) 2026 OL39m2 and are licensed under the MIT License.
 
 The Microsoft MPI installers included in the `prerequisites/` folder are redistributed under the terms of the Microsoft MPI License Agreement. For full terms and conditions, refer to the license agreement included with the Microsoft MPI installer.
 
+The motion converter in this distribution uses **bvhtodeepmimic** (https://github.com/BartMoyaers/BvhToDeepMimic), which is licensed under the MIT License. Copyright (c) Bart Moyaers. See LICENSE for details.
 
 ## Credits
 
